@@ -1,6 +1,6 @@
 # Bayesian Optimization on One Commute
 
-This is the code behind the video **Bayesian Optimization: The Key Concepts, on One Commute** (YouTube; the link follows once it is published).
+This is the code behind the video **Bayesian Optimization: The Key Concepts, on One Commute** (https://youtu.be/yw_YAYdY_QY).
 
 The question: **when should you leave home to be at work by 9:00, when every morning is different?**
 
